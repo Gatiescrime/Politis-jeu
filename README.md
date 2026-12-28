@@ -1,4 +1,4 @@
-# Politis 2.3 · Les Trois-Rives
+# Politis 2.4 · Les Trois-Rives
 
 [Accueil et didacticiel](https://gatiescrime.github.io/Politis-jeu/) · [Gouverner en mode simplifié](https://gatiescrime.github.io/Politis-jeu/?mode=simple) · [Administrer en mode avancé](https://gatiescrime.github.io/Politis-jeu/?mode=avance)
 
@@ -11,3 +11,5 @@ Les mécanismes sont des hypothèses de simulation. Les rapprochements avec les 
 Chaque conseil donne lieu à une gazette illustrée. Au bilan, explorez les variations de confiance et les comptes annuels. Les nouvelles parties intègrent quatre mensualités par conseil et une fiscalité distincte sur les bénéfices des ateliers.
 
 Nouveaux mandats de la version 2.3 · financez les escortes, comparez les prix livrés et suivez les commandes et les postes transférés entre les ateliers de la vallée. Les anciens mandats conservent leurs règles.
+
+Version 2.4 · retrouvez vos habitants dans la Gazette, suivez les ateliers et rejouez vos décisions dans cinq contextes économiques. Démarrez un nouveau mandat pour découvrir ces règles.
