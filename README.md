@@ -1,6 +1,10 @@
-# Politis 3.0.1 · Les Trois-Rives
+# Politis 3.0.2 · Les Trois-Rives
 
 [Accueil et didacticiel](https://gatiescrime.github.io/Politis-jeu/) · [Gouverner en mode simplifié](https://gatiescrime.github.io/Politis-jeu/?mode=simple) · [Administrer en mode avancé](https://gatiescrime.github.io/Politis-jeu/?mode=avance)
+
+**Version 3.0.2 · La Gazette de l’élection**
+
+Une édition spéciale ouvre chaque nouveau mandat simplifié. Découvrez les dégâts de la crue, les comptes des Trois-Rives et les attentes de Nour, Salomé et Adèle. Sélectionnez **Ouvrir les audiences** pour recevoir votre première visite. Les parties en cours reprennent à la dernière décision. Pour retrouver la une, ouvrez **Menu → Gazette de l’élection**. Les règles économiques sont inchangées.
 
 La crue a emporté le pont. Dans les nouveaux mandats simplifiés, neuf bourgs concurrents appliquent les positions transposables du corpus. Comparez vos trajectoires sur six années fictives. Recevez les habitants, arbitrez les demandes du village et découvrez le soir ce qui a changé. Votre mandat dure jusqu’à 18 conseils. Les crises découlent de vos décisions au fil de la partie. Le bilan permet de rejouer une réponse pour comparer les trajectoires.
 
