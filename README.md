@@ -1,10 +1,16 @@
-# Politis 3.0.2 · Les Trois-Rives
+# Politis 4.0 · Les Trois-Rives
 
 [Accueil et didacticiel](https://gatiescrime.github.io/Politis-jeu/) · [Gouverner en mode simplifié](https://gatiescrime.github.io/Politis-jeu/?mode=simple) · [Administrer en mode avancé](https://gatiescrime.github.io/Politis-jeu/?mode=avance)
 
+**Version 4.0 · Les choix d’aujourd’hui et leurs conséquences demain**
+
+Les nouveaux mandats utilisent un moteur révisé. Suivez les élèves, leurs apprentissages et leurs débouchés, les effets de la fiscalité, les conditions de vie et le fonctionnement des services publics. Consultez des projections à 10, 20 et 30 ans et 27 fiches scientifiques. En classe, trois expériences guidées permettent de comparer des décisions et d’exporter les résultats anonymes en CSV.
+
+Commencez une nouvelle partie pour appliquer les règles 4.0. Les anciens mandats conservent leurs calculs. Toutes les valeurs et projections du jeu sont des hypothèses de simulation, discutées dans les fiches du bilan.
+
 **Version 3.0.2 · La Gazette de l’élection**
 
-Une édition spéciale ouvre chaque nouveau mandat simplifié. Découvrez les dégâts de la crue, les comptes des Trois-Rives et les attentes de Nour, Salomé et Adèle. Sélectionnez **Ouvrir les audiences** pour recevoir votre première visite. Les parties en cours reprennent à la dernière décision. Pour retrouver la une, ouvrez **Menu → Gazette de l’élection**. Les règles économiques sont inchangées.
+Une édition spéciale ouvre chaque nouveau mandat simplifié. Découvrez les dégâts de la crue, les comptes des Trois-Rives et les attentes de Nour, Salomé et Adèle. Sélectionnez **Ouvrir les audiences** pour recevoir votre première visite. Les parties en cours reprennent à la dernière décision. Pour retrouver la une, ouvrez **Menu → Gazette de l’élection**. Les règles économiques étaient inchangées dans cette version.
 
 La crue a emporté le pont. Dans les nouveaux mandats simplifiés, neuf bourgs concurrents appliquent les positions transposables du corpus. Comparez vos trajectoires sur six années fictives. Recevez les habitants, arbitrez les demandes du village et découvrez le soir ce qui a changé. Votre mandat dure jusqu’à 18 conseils. Les crises découlent de vos décisions au fil de la partie. Le bilan permet de rejouer une réponse pour comparer les trajectoires.
 
