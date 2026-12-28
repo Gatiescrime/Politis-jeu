@@ -1,4 +1,4 @@
-# Politis 3.0 · Les Trois-Rives
+# Politis 3.0.1 · Les Trois-Rives
 
 [Accueil et didacticiel](https://gatiescrime.github.io/Politis-jeu/) · [Gouverner en mode simplifié](https://gatiescrime.github.io/Politis-jeu/?mode=simple) · [Administrer en mode avancé](https://gatiescrime.github.io/Politis-jeu/?mode=avance)
 
@@ -15,3 +15,7 @@ Nouveaux mandats de la version 2.3 · financez les escortes, comparez les prix l
 Version 2.4 · retrouvez vos habitants dans la Gazette, suivez les ateliers et rejouez vos décisions dans cinq contextes économiques. Démarrez un nouveau mandat pour découvrir ces règles.
 
 Version 3.0 · Dans une nouvelle partie, prononcez un discours si vous le souhaitez. Suivez les parcours des familles, les prêts et les ambassades. Au bilan, testez 100 variantes de votre mandat et consultez les hypothèses du modèle. La rubrique Jouer en classe isole chaque exercice de la partie personnelle. Les comparaisons de groupes se font en partageant manuellement des relevés sans noms ni votes.
+
+Version 3.0.1 · La revue de presse rassemble les chiffres du conseil et le courrier des lecteurs. Dans Héritage, essayez un autre contrat de charbon et testez une hypothèse sur 200 ou 2 000 trajectoires. Retrouvez les 20 fiches de lecture sous Données et hypothèses. Dans Programmes, vérifiez le poids de chaque décision sur les cinq axes.
+
+[Jouer en classe · exercice A](https://gatiescrime.github.io/Politis-jeu/?mode=simple&classe=2027) · Pour comparer les trajectoires, ouvrez Jouer en classe à l’accueil, puis Comparer les groupes. Les relevés se collent un par ligne. Le volet Suivre deux groupes repère le premier écart pour l’indicateur choisi.
